@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri — Dijital Sanat Galerisi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">🎨 ArtGallery</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Menüyü aç/kapat">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Ana Sayfa</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="gallery.html">Galeri</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="artists.html">Sanatçılar</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Hakkında</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">İletişim</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!--SAYFA İÇERİĞİ-->
+    <main class="container my-5">
+        <!--GALERİ BANNER-->
+        <section style="
+        background: linear-gradient(135deg, #1a1a1a 0%, #2d2000 100%);
+        padding: 60px 0;
+        border-bottom: 1px solid #333;">
+            <div class="container text-center">
+                <h1 class="display-5 fw-bold" style="color: #c9a84c;">
+                    🖼️ Sanat Galerisi
+                </h1>
+                <p style="color: #aaaaaa;" class="lead">
+                    Özgün eserleri keşfet, sanatın renkli dünyasına adım at
+                </p>
+            </div>
+        </section>
+
+
+        <section class="py-4" style="background-color: #111;">
+            <div class="container text-center">
+                <button class="btn btn-sm me-2 mb-2 filter-btn active-filter"
+                    style="background-color: #c9a84c; color: #000; border-radius: 20px;">
+                    Hepsi
+                </button>
+                <button class="btn btn-sm me-2 mb-2 filter-btn"
+                    style="border: 1px solid #c9a84c; color: #c9a84c; border-radius: 20px;">
+                    Soyut
+                </button>
+                <button class="btn btn-sm me-2 mb-2 filter-btn"
+                    style="border: 1px solid #c9a84c; color: #c9a84c; border-radius: 20px;">
+                    Portre
+                </button>
+                <button class="btn btn-sm me-2 mb-2 filter-btn"
+                    style="border: 1px solid #c9a84c; color: #c9a84c; border-radius: 20px;">
+                    Modern
+                </button>
+                <button class="btn btn-sm me-2 mb-2 filter-btn"
+                    style="border: 1px solid #c9a84c; color: #c9a84c; border-radius: 20px;">
+                    Doğa
+                </button>
+            </div>
+        </section>
+
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+
+                    <!-- Eser 1 -->
+                    <div class="col-md-4">
+                        <div class="art-card h-100">
+                            <img src="images/art-1.jpg" class="featured-img" alt="Soyut Renkli Eser">
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="mb-0" style="color: #c9a84c;">Renk Fırtınası</h5>
+                                    <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                        Soyut
+                                    </span>
+                                </div>
+                                <p style="color: #aaaaaa; font-size: 0.9rem;">
+                                    Canlı renklerin çarpışmasından doğan bu eser,
+                                    izleyicide güçlü duygular uyandırıyor.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small style="color: #666;">Sanatçı: Elena Voss</small>
+                                    <small style="color: #c9a84c;">⭐ 4.8</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Eser 2 -->
+                    <div class="col-md-4">
+                        <div class="art-card h-100">
+                            <img src="images/art-2.jpg" class="featured-img" alt="Karanlık Portre">
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="mb-0" style="color: #c9a84c;">Gölgeli Yüz</h5>
+                                    <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                        Portre
+                                    </span>
+                                </div>
+                                <p style="color: #aaaaaa; font-size: 0.9rem;">
+                                    Işık ve gölgenin ustaca kullanımıyla
+                                    hayat bulan gizemli bir portre çalışması.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small style="color: #666;">Sanatçı: Marcus Demir</small>
+                                    <small style="color: #c9a84c;">⭐ 4.9</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Eser 3 -->
+                    <div class="col-md-4">
+                        <div class="art-card h-100">
+                            <img src="images/art-3.jpg" class="featured-img" alt="Geometrik Modern">
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="mb-0" style="color: #c9a84c;">Geometrik Rüya</h5>
+                                    <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                        Modern
+                                    </span>
+                                </div>
+                                <p style="color: #aaaaaa; font-size: 0.9rem;">
+                                    Matematiksel hassasiyetle çizilmiş
+                                    geometrik formların büyüleyici dansı.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small style="color: #666;">Sanatçı: Yuki Tanaka</small>
+                                    <small style="color: #c9a84c;">⭐ 4.7</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Eser 4 -->
+                    <div class="col-md-4">
+                        <div class="art-card h-100">
+                            <img src="images/art-4.jpg" class="featured-img" alt="Doğa Manzarası">
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="mb-0" style="color: #c9a84c;">Sessiz Orman</h5>
+                                    <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                        Doğa
+                                    </span>
+                                </div>
+                                <p style="color: #aaaaaa; font-size: 0.9rem;">
+                                    Sabah sisinin arasında kaybolan orman,
+                                    huzur ve sükûnet vadediyor izleyiciye.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small style="color: #666;">Sanatçı: Sofia Larsen</small>
+                                    <small style="color: #c9a84c;">⭐ 4.6</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Eser 5 -->
+                    <div class="col-md-4">
+                        <div class="art-card h-100">
+                            <img src="images/art-5.jpg" class="featured-img" alt="Mavi Soyut">
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="mb-0" style="color: #c9a84c;">Mavi Derinlik</h5>
+                                    <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                        Soyut
+                                    </span>
+                                </div>
+                                <p style="color: #aaaaaa; font-size: 0.9rem;">
+                                    Mavinim sonsuz tonlarıyla oluşturulmuş
+                                    bu eser, okyanus derinliklerini çağrıştırıyor.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small style="color: #666;">Sanatçı: Elena Voss</small>
+                                    <small style="color: #c9a84c;">⭐ 4.5</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Eser 6 -->
+                    <div class="col-md-4">
+                        <div class="art-card h-100">
+                            <img src="images/art-6.jpg" class="featured-img" alt="Dijital Fantezi">
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="mb-0" style="color: #c9a84c;">Dijital Fantezi</h5>
+                                    <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                        Modern
+                                    </span>
+                                </div>
+                                <p style="color: #aaaaaa; font-size: 0.9rem;">
+                                    Gerçek ile hayal arasındaki ince çizgide
+                                    dans eden büyüleyici bir dijital kompozisyon.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small style="color: #666;">Sanatçı: Marcus Demir</small>
+                                    <small style="color: #c9a84c;">⭐ 4.9</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!--FOOTER-->
+    <footer>
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <h5 style="color: #c9a84c;">🎨 ArtGallery</h5>
+                    <p>Dijital sanatın en güzel eserleri bir arada.</p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h6 style="color: #c9a84c;">Hızlı Linkler</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="gallery.html">Galeri</a></li>
+                        <li><a href="artists.html">Sanatçılar</a></li>
+                        <li><a href="about.html">Hakkında</a></li>
+                        <li><a href="contact.html">İletişim</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h6 style="color: #c9a84c;">İletişim</h6>
+                    <p>📧 info@artgallery.com</p>
+                    <p>📍 İstanbul, Türkiye</p>
+                </div>
+
+            </div>
+
+            <hr style="border-color: #333;">
+            <p class="text-center mb-0">
+                © 2024 ArtGallery. Tüm hakları saklıdır.
+            </p>
+
+        </div>
+    </footer>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

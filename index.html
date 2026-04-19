@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijital Sanat Galerisi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">🎨 ArtGallery</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Menüyü aç/kapat">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Ana Sayfa</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Galeri</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="artists.html">Sanatçılar</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Hakkında</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">İletişim</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!--SAYFA İÇERİĞİ-->
+    <main class="container my-5">
+        <!--HERO SECTION -->
+        <section id="hero" style="
+        background-image: url('images/hero-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+        position: relative;">
+
+            <div style="
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.65);">
+            </div>
+
+            <div class="container text-center position-relative">
+                <h1 class="display-3 fw-bold mb-3" style="color: #c9a84c;">
+                    Sanatın Dijital Evreni
+                </h1>
+                <p class="lead mb-4" style="color: #e0e0e0; max-width: 600px; margin: 0 auto 30px;">
+                    Dünyanın dört bir yanından sanatçıların özgün eserlerini keşfet,
+                    ilham al ve koleksiyonuna ekle.
+                </p>
+                <a href="gallery.html" class="btn btn-lg me-3"
+                    style="background-color: #c9a84c; color: #000; font-weight: bold;">
+                    Galeriyi Keşfet
+                </a>
+                <a href="about.html" class="btn btn-lg btn-outline-light">
+                    Hakkımızda
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- ÖZELLİKLER SECTION  -->
+        <section id="features" class="py-5">
+            <div class="container">
+
+                <h2 class="text-center mb-5" style="color: #c9a84c;">
+                    Neden ArtGallery?
+                </h2>
+
+                <div class="row g-4">
+
+                    <!-- Kart 1 -->
+                    <div class="col-md-4">
+                        <div class="text-center p-4 h-100" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;">
+                            <div class="mb-3" style="font-size: 3rem;">🖼️</div>
+                            <h5 style="color: #c9a84c;">Özgün Eserler</h5>
+                            <p style="color: #aaaaaa;">
+                                Dünya genelinden seçilmiş, özgün ve sertifikalı
+                                dijital sanat eserlerini bir arada sunuyoruz.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kart 2 -->
+                    <div class="col-md-4">
+                        <div class="text-center p-4 h-100" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;">
+                            <div class="mb-3" style="font-size: 3rem;">🎨</div>
+                            <h5 style="color: #c9a84c;">Yetenekli Sanatçılar</h5>
+                            <p style="color: #aaaaaa;">
+                                Hem yeni yetişen hem de deneyimli sanatçıların
+                                profillerini incele, hikayelerini öğren.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kart 3 -->
+                    <div class="col-md-4">
+                        <div class="text-center p-4 h-100" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;">
+                            <div class="mb-3" style="font-size: 3rem;">🌍</div>
+                            <h5 style="color: #c9a84c;">Global Topluluk</h5>
+                            <p style="color: #aaaaaa;">
+                                50'den fazla ülkeden sanat severlerle buluş,
+                                eserleri paylaş ve ilham ver.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="featured" class="py-5" style="background-color: #111111;">
+            <div class="container">
+
+                <h2 class="text-center mb-2" style="color: #c9a84c;">
+                    Öne Çıkan Eserler
+                </h2>
+                <p class="text-center mb-5" style="color: #888;">
+                    Bu haftanın en beğenilen eserleri
+                </p>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card h-100" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;
+                        overflow: hidden;">
+                            <img src="images/featured-1.jpg" class="featured-img" alt="Soyut Renkli Tablo">
+                            <div class="card-body">
+                                <h5 class="card-title" style="color: #c9a84c;">Renklerin Dansı</h5>
+                                <p class="card-text" style="color: #aaaaaa;">
+                                    Soyut ekspresyonizmin canlı renk patlamalarıyla
+                                    dolu bu eser, duygusal bir yolculuğa çıkarıyor.
+                                </p>
+                                <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                    Soyut
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;
+                        overflow: hidden;">
+                            <img src="images/featured-2.jpg" class="featured-img" alt="Modern Sanat">
+                            <div class="card-body">
+                                <h5 class="card-title" style="color: #c9a84c;">Modern Çizgiler</h5>
+                                <p class="card-text" style="color: #aaaaaa;">
+                                    Geometrik formların modern yorumuyla
+                                    oluşturulmuş minimalist bir başyapıt.
+                                </p>
+                                <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                    Modern
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;
+                        overflow: hidden;">
+                            <img src="images/featured-3.jpg" class="featured-img" alt="Yağlı Boya Portre">
+                            <div class="card-body">
+                                <h5 class="card-title" style="color: #c9a84c;">Sessiz Bakış</h5>
+                                <p class="card-text" style="color: #aaaaaa;">
+                                    Yağlı boya tekniğiyle hayat bulan bu portre,
+                                    izleyiciyle derin bir bağ kuruyor.
+                                </p>
+                                <span class="badge" style="background-color: #c9a84c; color: #000;">
+                                    Portre
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="gallery.html" class="btn btn-outline-warning btn-lg">
+                        Tüm Eserleri Gör →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CTA SECTION  -->
+        <section id="cta" class="py-5 text-center">
+            <div class="container">
+                <h2 class="mb-3" style="color: #c9a84c;">
+                    Sanatçı mısın?
+                </h2>
+                <p class="lead mb-4" style="color: #aaaaaa; max-width: 500px; margin: 0 auto 30px;">
+                    Sen de eserlerini dünyayla paylaş.
+                    Topluluğumuza katıl, galerin hazır!
+                </p>
+                <a href="contact.html" class="btn btn-lg"
+                    style="background-color: #c9a84c; color: #000; font-weight: bold;">
+                    Hemen Başvur
+                </a>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!--FOOTER-->
+    <footer>
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <h5 style="color: #c9a84c;">🎨 ArtGallery</h5>
+                    <p>Dijital sanatın en güzel eserleri bir arada.</p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h6 style="color: #c9a84c;">Hızlı Linkler</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="gallery.html">Galeri</a></li>
+                        <li><a href="artists.html">Sanatçılar</a></li>
+                        <li><a href="about.html">Hakkında</a></li>
+                        <li><a href="contact.html">İletişim</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h6 style="color: #c9a84c;">İletişim</h6>
+                    <p>📧 info@artgallery.com</p>
+                    <p>📍 İstanbul, Türkiye</p>
+                </div>
+
+            </div>
+
+            <hr style="border-color: #333;">
+            <p class="text-center mb-0">
+                © 2024 ArtGallery. Tüm hakları saklıdır.
+            </p>
+
+        </div>
+    </footer>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

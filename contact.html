@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim — Dijital Sanat Galerisi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">🎨 ArtGallery</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Menüyü aç/kapat">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Ana Sayfa</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Galeri</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="artists.html">Sanatçılar</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Hakkında</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">İletişim</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!--SAYFA İÇERİĞİ-->
+    <main class="container my-5">
+        <!-- İLETİŞİM -->
+        <section style="
+        background: linear-gradient(135deg, #1a1a1a 0%, #2d2000 100%);
+        padding: 60px 0;
+        border-bottom: 1px solid #333;">
+            <div class="container text-center">
+                <h1 class="display-5 fw-bold" style="color: #c9a84c;">
+                    📬 İletişim
+                </h1>
+                <p class="lead" style="color: #aaaaaa;">
+                    Sorularınız, önerileriniz veya iş birliği teklifleriniz için bize ulaşın
+                </p>
+            </div>
+        </section>
+
+
+        <!--  FORM & BİLGİ ALANI -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-5">
+
+                    <div class="col-md-7">
+                        <h3 class="mb-4" style="color: #c9a84c;">
+                            Bize Mesaj Gönderin
+                        </h3>
+
+                        <div class="p-4" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;">
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label style="color: #aaaaaa;" class="mb-1">
+                                        Ad Soyad
+                                    </label>
+                                    <input type="text" class="form-control" placeholder="Adınız Soyadınız" style="
+                                        background-color: #111;
+                                        border: 1px solid #444;
+                                        color: #f0f0f0;">
+                                </div>
+                                <div class="col-md-6">
+                                    <label style="color: #aaaaaa;" class="mb-1">
+                                        E-posta
+                                    </label>
+                                    <input type="email" class="form-control" placeholder="email@ornek.com" style="
+                                        background-color: #111;
+                                        border: 1px solid #444;
+                                        color: #f0f0f0;">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label style="color: #aaaaaa;" class="mb-1">
+                                    Konu
+                                </label>
+                                <select class="form-select" style="
+                                background-color: #111;
+                                border: 1px solid #444;
+                                color: #f0f0f0;">
+                                    <option value="">Konu seçin...</option>
+                                    <option>Genel Bilgi</option>
+                                    <option>Sanatçı Başvurusu</option>
+                                    <option>İş Birliği Teklifi</option>
+                                    <option>Teknik Destek</option>
+                                    <option>Diğer</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label style="color: #aaaaaa;" class="mb-1">
+                                    Mesajınız
+                                </label>
+                                <textarea class="form-control" rows="5" placeholder="Mesajınızı buraya yazın..." style="
+                                    background-color: #111;
+                                    border: 1px solid #444;
+                                    color: #f0f0f0;
+                                    resize: none;">
+                            </textarea>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="kvkk"
+                                        style="border-color: #c9a84c;">
+                                    <label class="form-check-label" for="kvkk" style="color: #888; font-size: 0.85rem;">
+                                        Kişisel verilerimin işlenmesine onay veriyorum.
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn w-100 fw-bold" style="
+                            background-color: #c9a84c;
+                            color: #000;
+                            padding: 12px;
+                            border-radius: 8px;
+                            font-size: 1rem;">
+                                ✉️ Mesajı Gönder
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <div class="col-md-5">
+                        <h3 class="mb-4" style="color: #c9a84c;">
+                            İletişim Bilgileri
+                        </h3>
+
+                        <div class="p-3 mb-3 d-flex align-items-start gap-3" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;">
+                            <div style="font-size: 1.8rem;">📍</div>
+                            <div>
+                                <h6 style="color: #c9a84c;" class="mb-1">Adres</h6>
+                                <p style="color: #aaaaaa; margin: 0; font-size: 0.9rem;">
+                                    Sanat Sokak No:42<br>
+                                    Beyoğlu, İstanbul<br>
+                                    Türkiye
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="p-3 mb-3 d-flex align-items-start gap-3" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;">
+                            <div style="font-size: 1.8rem;">📞</div>
+                            <div>
+                                <h6 style="color: #c9a84c;" class="mb-1">Telefon</h6>
+                                <p style="color: #aaaaaa; margin: 0; font-size: 0.9rem;">
+                                    +90 (212) 555 0142<br>
+                                    Hafta içi 09:00 — 18:00
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="p-3 mb-3 d-flex align-items-start gap-3" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;">
+                            <div style="font-size: 1.8rem;">📧</div>
+                            <div>
+                                <h6 style="color: #c9a84c;" class="mb-1">E-posta</h6>
+                                <p style="color: #aaaaaa; margin: 0; font-size: 0.9rem;">
+                                    info@artgallery.com<br>
+                                    destek@artgallery.com
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="p-3 d-flex align-items-start gap-3" style="
+                        background-color: #1a1a1a;
+                        border: 1px solid #333;
+                        border-radius: 12px;">
+                            <div style="font-size: 1.8rem;">🕐</div>
+                            <div>
+                                <h6 style="color: #c9a84c;" class="mb-1">
+                                    Çalışma Saatleri
+                                </h6>
+                                <p style="color: #aaaaaa; margin: 0; font-size: 0.9rem;">
+                                    Pazartesi — Cuma: 09:00 — 18:00<br>
+                                    Cumartesi: 10:00 — 15:00<br>
+                                    Pazar: Kapalı
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SOSYAL MEDYA -->
+        <section class="py-5 text-center" style="background-color: #111; border-top: 1px solid #333;">
+            <div class="container">
+                <h3 class="mb-4" style="color: #c9a84c;">
+                    Bizi Takip Edin
+                </h3>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+                    <a href="#" class="btn btn-outline-warning px-4">
+                        📘 Facebook
+                    </a>
+                    <a href="#" class="btn btn-outline-warning px-4">
+                        📸 Instagram
+                    </a>
+                    <a href="#" class="btn btn-outline-warning px-4">
+                        🐦 Twitter
+                    </a>
+                    <a href="#" class="btn btn-outline-warning px-4">
+                        🎨 Pinterest
+                    </a>
+                    <a href="#" class="btn btn-outline-warning px-4">
+                        💼 LinkedIn
+                    </a>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!--FOOTER-->
+    <footer>
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <h5 style="color: #c9a84c;">🎨 ArtGallery</h5>
+                    <p>Dijital sanatın en güzel eserleri bir arada.</p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h6 style="color: #c9a84c;">Hızlı Linkler</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="gallery.html">Galeri</a></li>
+                        <li><a href="artists.html">Sanatçılar</a></li>
+                        <li><a href="about.html">Hakkında</a></li>
+                        <li><a href="contact.html">İletişim</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h6 style="color: #c9a84c;">İletişim</h6>
+                    <p>📧 info@artgallery.com</p>
+                    <p>📍 İstanbul, Türkiye</p>
+                </div>
+
+            </div>
+
+            <hr style="border-color: #333;">
+            <p class="text-center mb-0">
+                © 2024 ArtGallery. Tüm hakları saklıdır.
+            </p>
+
+        </div>
+    </footer>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
